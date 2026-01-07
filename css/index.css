@@ -707,15 +707,15 @@ p:not(:first-child) {
 }
 
 .social-icon-dribbble {
-  background-image: url(./svg/001-dribbble.svg);
+  background-image: url(../svg/001-dribbble.svg);
 }
 
 .social-icon-pinterest {
-  background-image: url(./svg/001-pinterest.svg);
+  background-image: url(../svg/001-pinterest.svg);
 }
 
 .social-icon-tumblr {
-  background-image: url(./svg/003-tumblr.svg);
+  background-image: url(../svg/003-tumblr.svg);
 }
 
 .copyright-wrapper {
@@ -897,3 +897,4 @@ p:not(:first-child) {
 .textarea:focus {
   outline: 1px solid #b59f5b;
 }
+
