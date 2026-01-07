@@ -437,7 +437,7 @@ p:not(:first-child) {
 .search-button {
   border: none;
   width: 47px;
-  background-image: url(./svg/search.svg);
+  background-image: url(../svg/search.svg);
   background-repeat: no-repeat;
   background-size: 16px;
   background-position: center;
@@ -897,4 +897,5 @@ p:not(:first-child) {
 .textarea:focus {
   outline: 1px solid #b59f5b;
 }
+
 
