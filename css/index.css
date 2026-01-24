@@ -802,7 +802,7 @@ p:not(:first-child) {
   -moz-appearance: none;
   -o-appearance: none;
   z-index: 2;
-  background-image: url(./svg/form-arrows.svg);
+  background-image: url(../svg/form-arrows.svg);
   background-size: 10px;
   background-repeat: no-repeat;
   background-position: right 15px center;
@@ -897,5 +897,6 @@ p:not(:first-child) {
 .textarea:focus {
   outline: 1px solid #b59f5b;
 }
+
 
 
