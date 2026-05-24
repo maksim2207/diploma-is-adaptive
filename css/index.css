@@ -669,6 +669,12 @@ p:not(:first-child) {
   width: 140px;
   height: 48px;
   margin: 0;
+  padding-top: 15px;
+}
+
+.mailing-button {
+  text-align: center;
+  align-items: center;
 }
 
 /*  footer  */
